@@ -1,0 +1,15 @@
+{
+  "name": "Mods-Iniciales",
+  "version": "1.0.0",
+  "author": "EnzoEB13",
+  "mods": [
+    {
+      "name": "BetterF3-11.0.3-Forge-1.21.1.jar",
+      "url": "https://github.com/EnzoEB13/Mods-Servidor/releases/download/v1.0.0/BetterF3-11.0.3-Forge-1.21.1.jar"
+    },
+    {
+      "name": "cloth-config-15.0.140-forge.jar",
+      "url": "https://github.com/EnzoEB13/Mods-Servidor/releases/download/v1.0.0/cloth-config-15.0.140-forge.jar"
+    }
+  ]
+}
